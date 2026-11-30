@@ -1,0 +1,1 @@
+# -storage-emulated-0-Download-Orichalcos-1.2-Deck-Orichalcos.ydk
